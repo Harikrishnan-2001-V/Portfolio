@@ -578,6 +578,7 @@ h1 span {
 .project-card {
   display: flex;
   min-height: 290px;
+  min-width: 0;
   flex-direction: column;
   padding: 23px;
   border: 1px solid rgba(255, 255, 255, 0.13);
@@ -619,6 +620,8 @@ h1 span {
   margin-bottom: 20px;
   color: #b7c2d0;
   font-size: 0.88rem;
+  max-width: 100%;
+  overflow-wrap: anywhere;
 }
 
 .tag-list {
@@ -778,6 +781,10 @@ h1 span {
 
   .project-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .personal-project-group .project-grid {
+    grid-template-columns: 1fr;
   }
 
   .two-column,
